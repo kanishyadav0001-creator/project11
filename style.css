@@ -1,0 +1,26 @@
+body{
+    background-color: #f3b8b8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Attribute selector */
+h1 {
+    color: #0b6fe0;
+    text-decoration: none;
+}
+
+h1:hover {
+    color: #ed481f;
+    
+}
+
+p {
+    color: #1c252e;
+    text-decoration: none;
+}
+
+p:hover {
+    color: #ed481f;
+    
+}
